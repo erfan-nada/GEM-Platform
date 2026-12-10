@@ -1,0 +1,10 @@
+# Keep local secrets and build leftovers out of Vercel uploads.
+.env
+.env.*
+!.env.example
+node_modules
+**/node_modules
+apps/web/dist
+unity
+.impeccable
+.DS_Store
